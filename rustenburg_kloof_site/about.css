@@ -1,0 +1,179 @@
+/* About Us Page Custom Styles */
+:root {
+  --earth-green: #2f7a4d;
+  --earth-brown: #8d6e63;
+  --earth-beige: #f7f3e9;
+  --feature-bg: #f3f7f3;
+}
+.about-hero {
+  background: linear-gradient(rgba(47,122,77,0.45), rgba(47,122,77,0.45)), url('assets/images/waterfall.jpeg') center/cover no-repeat;
+  min-height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.about-hero-overlay {
+  text-align: center;
+  color: #fff;
+  padding: 2.5rem 1rem;
+  background: rgba(47,122,77,0.35);
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  max-width: 600px;
+  margin: 0 auto;
+}
+.about-hero-tag {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 400;
+}
+.about-hero-btn {
+  margin-top: 1rem;
+  background: var(--earth-brown);
+  color: #fff;
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(47,122,77,0.08);
+  transition: background 0.2s;
+}
+.about-hero-btn:hover {
+  background: var(--earth-green);
+}
+.about-story {
+  background: var(--earth-beige);
+  padding: 2.5rem 1rem;
+}
+.about-story-inner {
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+.about-story-text {
+  flex: 1 1 320px;
+  min-width: 280px;
+}
+.about-story-img {
+  flex: 1 1 320px;
+  min-width: 220px;
+  text-align: center;
+}
+.about-story-img img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(47,122,77,0.10);
+}
+@media (max-width: 800px) {
+  .about-story-inner {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .about-story-img img {
+    max-width: 100%;
+  }
+}
+.about-features {
+  background: var(--feature-bg);
+  padding: 2.5rem 1rem;
+}
+.about-features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.feature-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(47,122,77,0.08);
+  padding: 1.5rem 1rem;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.feature-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 6px 24px rgba(47,122,77,0.13);
+}
+.feature-icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 1rem auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.nature-icon {
+  background: url('data:image/svg+xml;utf8,<svg width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="24" fill="%232f7a4d"/><path d="M12 36c0-3 3-3 3-6s-3-3-3-6 3-3 3-6-3-3-3-6" stroke="%23fff" stroke-width="2"/><path d="M36 36c0-3-3-3-3-6s3-3 3-6-3-3-3-6 3-3 3-6" stroke="%23fff" stroke-width="2"/></svg>') center/cover no-repeat;
+}
+.family-icon {
+  background: url('data:image/svg+xml;utf8,<svg width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="24" fill="%23f3c26b"/><rect x="14" y="24" width="20" height="8" rx="4" fill="%232f7a4d"/><circle cx="24" cy="18" r="6" fill="%232f7a4d"/></svg>') center/cover no-repeat;
+}
+.comfort-icon {
+  background: url('data:image/svg+xml;utf8,<svg width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="24" fill="%238d6e63"/><rect x="12" y="28" width="24" height="8" rx="4" fill="%23f3c26b"/><rect x="18" y="16" width="12" height="12" rx="6" fill="%232f7a4d"/></svg>') center/cover no-repeat;
+}
+.corporate-icon {
+  background: url('data:image/svg+xml;utf8,<svg width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="24" fill="%23f3c26b"/><rect x="12" y="20" width="24" height="8" rx="4" fill="%238d6e63"/><rect x="20" y="12" width="8" height="8" rx="4" fill="%232f7a4d"/></svg>') center/cover no-repeat;
+}
+.about-mission {
+  background: linear-gradient(120deg, #e8f5e9 60%, #f7f3e9 100%);
+  padding: 2.5rem 1rem;
+  text-align: center;
+}
+.about-mission-inner {
+  max-width: 700px;
+  margin: 0 auto;
+  background: rgba(47,122,77,0.07);
+  border-radius: 16px;
+  padding: 2rem 1rem;
+  box-shadow: 0 2px 12px rgba(47,122,77,0.07);
+}
+.about-cta {
+  background: #fff;
+  padding: 2.5rem 1rem;
+  text-align: center;
+}
+.about-cta-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s, transform 0.7s;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: none;
+}
+@media (max-width: 600px) {
+  .about-hero {
+    min-height: 220px;
+  }
+  .about-hero-overlay {
+    padding: 1.5rem 0.5rem;
+    max-width: 98vw;
+  }
+  .about-story-inner {
+    gap: 1rem;
+  }
+  .about-features-grid {
+    gap: 1rem;
+  }
+  .feature-card {
+    padding: 1rem 0.5rem;
+  }
+  .about-mission-inner {
+    padding: 1.2rem 0.5rem;
+  }
+  .about-cta-actions {
+    gap: 0.5rem;
+  }
+}

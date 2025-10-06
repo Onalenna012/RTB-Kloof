@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Get in touch with Rustenburg Kloof Resort. Call 014 594 1038 or email admin@rtbkloof.co.za. Visit us at No. 1 Donkerhoek Road, Rustenburg, South Africa.">
+  <title>Contact Rustenburg Kloof | Holiday Resort in Rustenburg, South Africa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles/modern-components.css">
+  <script src="animations.js" defer></script>
+  <script src="js/modern-features.js" defer></script>
+  <script src="js/chatbot-responses.js" type="module"></script>
+  <script src="js/chatbot.js" type="module"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner container">
+      <div class="brand">
+        <h1>Rustenburg Kloof</h1>
+        <div class="tag">Resort & Conference Centre</div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="accommodation.html">Accommodation</a>
+        <a href="stands.html">Stands</a>
+        <div class="dropdown">
+          <a href="prices.html" class="dropdown-trigger">Rates & Booking</a>
+          <div class="dropdown-content">
+            <div class="mega-menu">
+              <div class="mega-menu-section">
+                <h4>Current Rates</h4>
+                <div class="season-indicator">Current Season: Out Season</div>
+                <ul class="rate-list">
+                  <li><span>6 Bed Chalet</span> <span>From R2,200</span></li>
+                  <li><span>4 Bed Chalet</span> <span>From R1,650</span></li>
+                  <li><span>En Suite Room</span> <span>R1,100</span></li>
+                  <li><span>Camping</span> <span>From R250</span></li>
+                </ul>
+              </div>
+              <div class="mega-menu-section">
+                <h4>Quick Links</h4>
+                <ul class="quick-links">
+                  <li><a href="prices.html">Full Price List</a></li>
+                  <li><a href="booking-info.html">Booking Information</a></li>
+                  <li><a href="specials.html">Special Offers</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="#book" class="book-btn">Book Your Stay</a>
+      </nav>
+      <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="container section">
+      <h2>Contact</h2>
+      <p><strong>Tel:</strong> 014 594 1038<br>
+         <strong>Email:</strong> <a href="mailto:admin@rtbkloof.co.za">admin@rtbkloof.co.za</a><br>
+         <strong>Address:</strong> No. 1 Donkerhoek Road, Rustenburg</p>
+      
+      <div class="contact-layout">
+        <div class="contact-info">
+          <h3>Quick Help</h3>
+          <div id="chat-interface" class="chat-interface">
+            <div id="chat-messages" class="chat-messages"></div>
+            <input type="text" id="chat-input" class="chat-input" 
+              placeholder="Ask about bookings, prices, or availability..." />
+          </div>
+        </div>
+        
+        <div class="contact-form">
+          <h3>Book Directly</h3>
+      <section id="book" class="container section">
+        <h3>Book / Enquiry</h3>
+        <form id="bookingForm" class="form">
+          <div class="grid-2">
+            <label><span>Name</span><input name="name" required></label>
+            <label><span>Phone</span><input name="phone" required></label>
+          </div>
+          <div class="grid-2">
+            <label><span>Email</span><input name="email" type="email" required></label>
+            <label><span>Accommodation Type</span>
+              <select name="accom">
+                <option>6 Bed Chalet (A Type)</option>
+                <option>4 Bed Chalet (C Type)</option>
+                <option>En Suite Room</option>
+                <option>Caravan / Tent Stand</option>
+              </select>
+            </label>
+          </div>
+          <div class="grid-2">
+            <label><span>Check-in</span><input name="checkin" type="date" required></label>
+            <label><span>Check-out</span><input name="checkout" type="date" required></label>
+          </div>
+          <label><span>Message / Special Requests</span><textarea name="message"></textarea></label>
+          <div class="form-actions">
+            <button type="submit" class="btn">Send Enquiry</button>
+            <a class="btn ghost" href="https://wa.me/278145941038?text=Hi%20Rustenburg%20Kloof,%20I%20want%20to%20book" target="_blank" rel="noopener">Book via WhatsApp</a>
+          </div>
+          <p class="small">After submission it will open your default email client with the details.</p>
+        </form>
+      </section>
+      <div id="map" class="map-placeholder">
+        <div class="map-embed-wrap">
+          <iframe
+            class="map-embed"
+            title="Rustenburg Kloof Resort Map"
+            src="https://www.google.com/maps?q=No.+1+Donkerhoek+Road,+Rustenburg,+South+Africa&output=embed"
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>Contact us: <a href="tel:0145941038">014 594 1038</a> | <a href="mailto:admin@rtbkloof.co.za">admin@rtbkloof.co.za</a></p>
+      <p>Address: No. 1 Donkerhoek Road, Rustenburg</p>
+      <p>Check-in: 14:00 | Check-out: 10:00</p>
+      <p>&copy; 2025 Rustenburg Kloof Holiday Resort & Conference Centre. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
